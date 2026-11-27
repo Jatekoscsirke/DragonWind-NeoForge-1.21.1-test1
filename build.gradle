@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+version = mod_version
+group = 'com.dragonwind'
+base { archivesName = 'dragonwind' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = neo_version
+    runs { client { client() } }
+    mods { dragonwind { sourceSet sourceSets.main } }
+}
+def dragons = fileTree('libs') { include 'bookofdragons*.jar' }
+def fauna = fileTree('libs') { include 'faunaengine*.jar' }
+dependencies { implementation dragons; implementation fauna }
+tasks.named('compileJava') { doFirst {
+    if (dragons.files.size() != 1 || fauna.files.size() != 1) throw new GradleException('Put exactly one NeoForge 1.21.1 JAR of Book of Dragons and Fauna Engine each in libs.')
+    if ((dragons.files + fauna.files).any { it.name.contains('1.20.1') }) throw new GradleException('Old 1.20.1 dependencies are not compatible.')
+} }
+tasks.named('processResources') { filesMatching('META-INF/neoforge.mods.toml') { expand(mod_version: mod_version) } }

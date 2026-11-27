@@ -1,0 +1,117 @@
+{
+  "gentle": {
+    "sounds": [
+      "dragonwind:wind_gentle_01"
+    ]
+  },
+  "cruise": {
+    "sounds": [
+      "dragonwind:wind_cruise_01"
+    ]
+  },
+  "highspeed": {
+    "sounds": [
+      "dragonwind:wind_highspeed_01"
+    ]
+  },
+  "extreme": {
+    "sounds": [
+      "dragonwind:wind_extreme_01"
+    ]
+  },
+  "dive": {
+    "sounds": [
+      "dragonwind:wind_dive_01"
+    ]
+  },
+  "gust": {
+    "sounds": [
+      "dragonwind:wind_gust_01",
+      "dragonwind:wind_gust_02",
+      "dragonwind:wind_gust_03",
+      "dragonwind:wind_gust_04",
+      "dragonwind:wind_gust_05",
+      "dragonwind:wind_gust_06"
+    ]
+  },
+  "whoosh": {
+    "sounds": [
+      "dragonwind:wind_whoosh_01"
+    ]
+  },
+  "brake_gentle": {
+    "sounds": [
+      "dragonwind:wind_brake_gentle_v2"
+    ]
+  },
+  "brake_medium": {
+    "sounds": [
+      "dragonwind:wind_brake_medium"
+    ]
+  },
+  "brake_heavy": {
+    "sounds": [
+      "dragonwind:wind_brake_03"
+    ]
+  },
+  "hover": {
+    "sounds": [
+      "dragonwind:wind_hover_01",
+      "dragonwind:wind_hover_02",
+      "dragonwind:wind_hover_03"
+    ]
+  },
+  "pullout": {
+    "sounds": [
+      "dragonwind:wind_pullout_05",
+      "dragonwind:wind_pullout_06",
+      "dragonwind:wind_pullout_07",
+      "dragonwind:wind_pullout_08",
+      "dragonwind:wind_pullout_09"
+    ]
+  },
+  "ground_landing": {
+    "sounds": [
+      "dragonwind:ground_landing_variant_02_v3",
+      "dragonwind:ground_landing_variant_03_v3",
+      "dragonwind:ground_landing_variant_04_v3"
+    ]
+  },
+  "water_impact": {
+    "sounds": [
+      "dragonwind:water_impact_variant_02_v3",
+      "dragonwind:water_impact_variant_03_v3",
+      "dragonwind:water_impact_variant_04_v3"
+    ]
+  },
+  "ground_crash": {
+    "sounds": [
+      "dragonwind:ground_dive_crash"
+    ]
+  },
+  "water_crash": {
+    "sounds": [
+      "dragonwind:water_dive_crash"
+    ]
+  },
+  "dodge_low": {
+    "sounds": [
+      "dragonwind:dodge_low"
+    ]
+  },
+  "dodge_medium": {
+    "sounds": [
+      "dragonwind:dodge_medium"
+    ]
+  },
+  "dodge_high": {
+    "sounds": [
+      "dragonwind:dodge_high"
+    ]
+  },
+  "dodge_dive": {
+    "sounds": [
+      "dragonwind:dodge_dive"
+    ]
+  }
+}
